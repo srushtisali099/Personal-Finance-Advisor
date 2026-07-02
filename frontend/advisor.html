@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Advisor</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/advisor.css') }}">
+
+</head>
+
+<body>
+
+    <!-- ================= Sidebar ================= -->
+
+    <div class="sidebar">
+
+        <h2>Finance AI</h2>
+
+        <a href="/dashboard">🏠 Dashboard</a>
+
+        <a href="/income">💰 Income</a>
+
+        <a href="/expense">💸 Expense</a>
+
+        <a href="/forecast-page">📊 Forecast</a>
+
+        <a href="/advisor-page" class="active">🤖 AI Advisor</a>
+
+        <button id="logoutBtn">
+            Logout
+        </button>
+
+    </div>
+
+
+    <!-- ================= Main ================= -->
+
+    <div class="main">
+
+        <!-- Topbar -->
+
+        <div class="topbar">
+
+            <h1>AI Financial Advisor</h1>
+
+            <div class="user-info">
+                Welcome,
+                <span id="username"></span>
+            </div>
+
+        </div>
+
+
+        <!-- ================= First Row ================= -->
+
+        <div class="cards">
+
+            <div class="card score-card">
+
+                <h3>🏆 Financial Score</h3>
+
+                <h2 id="score">0</h2>
+
+            </div>
+
+
+            <div class="card health-card">
+
+                <h3>❤️ Financial Health</h3>
+
+                <h2 id="health">--</h2>
+
+            </div>
+
+
+            <div class="card budget-card">
+
+                <h3>📊 Budget Status</h3>
+
+                <h2 id="budgetStatus">--</h2>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= Second Row ================= -->
+
+        <div class="cards">
+
+            <div class="card saving-card">
+
+                <h3>💰 Current Savings</h3>
+
+                <h2 id="currentSavings">₹0</h2>
+
+            </div>
+
+             <div class="card spending-card">
+                <h3>⚠️ Spending Level</h3>
+                <h2 id="spendingLevel">--</h2>
+            </div>
+
+            <div class="card budgetLeft-card">
+                <h3>📊 Budget Left</h3>
+                <h2 id="budgetLeft">₹0</h2>
+            </div>
+
+           
+
+        </div>
+
+
+
+        <!-- ================= Third Row ================= -->
+
+        <div class="cards">
+
+            <div class="card emergency-card">
+
+                <h3>🛡 Emergency Fund Goal</h3>
+
+                <h2 id="emergencyFund">₹0</h2>
+
+            </div>
+
+
+            <div class="card recommendation-card">
+
+                <h3>🎯 Recommended Monthly Saving</h3>
+
+                <h2 id="savingGoal">₹0</h2>
+
+            </div>
+
+
+            <div class="card additional-card">
+
+                <h3>💵 Additional Saving Needed</h3>
+
+                <h2 id="additionalSaving">₹0</h2>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= Recommendation Section ================= -->
+
+        <div class="recommendation-section">
+
+            <h2>💡 Personalized AI Recommendations</h2>
+
+            <div id="recommendationList">
+
+                <!-- JavaScript will add recommendations here -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="{{ url_for('static', filename='js/advisor.js') }}"></script>
+
+</body>
+
+</html>

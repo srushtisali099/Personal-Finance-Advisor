@@ -1,0 +1,460 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    display:flex;
+    background:#f3f4f6;
+}
+
+/* ================= Sidebar ================= */
+
+.sidebar{
+
+    width:240px;
+    height:100vh;
+    background:#1e293b;
+
+    color:white;
+
+    position:fixed;
+
+    padding:25px 20px;
+
+}
+
+.sidebar h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    font-size:34px;
+
+}
+
+.sidebar a{
+
+    display:block;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px;
+
+    margin-top:8px;
+
+    border-radius:10px;
+
+    transition:0.3s;
+
+    font-size:17px;
+
+}
+
+.sidebar a:hover{
+
+    background:#334155;
+
+    padding-left:22px;
+
+}
+
+.sidebar button{
+
+    width:100%;
+
+    margin-top:50px;
+
+    padding:14px;
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.sidebar button:hover{
+
+    background:#dc2626;
+
+}
+
+/* ================= Main ================= */
+
+.main{
+
+    margin-left:240px;
+
+    width:calc(100% - 240px);
+
+    padding:20px 28px;
+
+}
+
+/* ================= Topbar ================= */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:100px;
+
+}
+
+.topbar h1{
+
+    font-size:42px;
+
+    color:#111827;
+
+}
+
+.user-info{
+
+    background:white;
+
+    padding:12px 25px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:#2563eb;
+
+}
+
+.user-info span{
+
+    color:#111827;
+
+}
+
+/* ================= Cards ================= */
+
+.cards{
+
+    display:flex;
+
+    gap:22px;
+
+    margin-bottom:35px;
+
+}
+
+.card{
+
+    flex:1;
+
+    background:white;
+
+    padding:28px;
+
+    border-radius:14px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.card h3{
+
+    color:#6b7280;
+
+    margin-bottom:15px;
+
+    font-size:22px;
+
+}
+
+.card h2{
+
+    font-size:40px;
+
+    color:#111827;
+
+}
+
+.income{
+
+    border-left:8px solid #10b981;
+
+}
+
+.expense{
+
+    border-left:8px solid #ef4444;
+
+}
+
+.savings{
+
+    border-left:8px solid #3b82f6;
+
+}
+
+/* ================= Charts ================= */
+
+.charts{
+
+    display:flex;
+
+    gap:22px;
+
+    align-items:flex-start;
+
+}
+
+.chart-card{
+
+    flex:1;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:14px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+    text-align:center;
+
+}
+
+.chart-card h2{
+
+    margin-bottom:15px;
+
+    color:#111827;
+
+    font-size:30px;
+
+}
+
+.chart-card canvas{
+
+    width:100% !important;
+
+    max-width:330px;
+
+    height:330px !important;
+
+    margin:auto;
+
+}
+
+/* ================= Responsive ================= */
+
+@media(max-width:1000px){
+    .cards{
+        flex-direction:column;
+    }
+
+    .charts{
+        flex-direction:column;
+    }
+
+    .chart-card{
+        width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+    .sidebar{
+        width:200px;
+    }
+
+    .main{
+        margin-left:200px;
+        width:calc(100% - 200px);
+    }
+
+    .topbar{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+}
+
+
+
+/* ================= FORM ================= */
+
+.form-card{
+    background:white;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+    margin-bottom:35px;
+}
+
+.form-card h2{
+    margin-bottom:20px;
+}
+
+.form-card label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.form-card input{
+    width:100%;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.form-card button{
+    margin-top:20px;
+    width:100%;
+    padding:14px;
+    background:#10b981;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+.form-card button:hover{
+    background:#059669;
+}
+
+/* ================= TABLE ================= */
+
+.table-card{
+    background:white;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+.table-card h2{
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+    padding:14px;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #e5e7eb;
+    text-align:center;
+}
+
+tr:hover{
+    background:#f3f4f6;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}
+
+.forecast-header {
+    margin-bottom: 30px;
+}
+
+.forecast-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.forecast-header p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Bigger cards */
+.cards-row {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* Base card style */
+.card {
+    flex: 1;
+    padding: 35px;
+    border-radius: 18px;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Income card */
+.income-card {
+    background: linear-gradient(135deg, #ff4e50, #f9d423);
+}
+
+/* Expense card */
+.expense-card {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* Big numbers */
+.card h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+/* Description */
+.card p {
+    opacity: 0.9;
+}

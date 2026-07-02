@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Forecast</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/income.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        .cards-row {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            flex: 1;
+            padding: 20px;
+            border-radius: 12px;
+            color: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        
+        .expense { background: #e74c3c; }
+        .savings { background: #3498db; }
+
+        .chart-card {
+            margin-top: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+
+    <h2>Finance AI</h2>
+
+    <a href="/dashboard">🏠 Dashboard</a>
+    <a href="/income">💰 Income</a>
+    <a href="/expense">💸 Expense</a>
+    <a href="/forecast-page">📊 Forecast</a>
+    <a href="/advisor-page">🤖 AI Advisor</a>
+    
+
+    <button id="logoutBtn">Logout</button>
+
+</div>
+
+<!-- Main -->
+<div class="main">
+
+    <!-- Topbar -->
+    <div class="topbar">
+
+        <h1>Future Forecast</h1>
+
+        <div class="user-info">
+            Welcome,
+            <span id="username"></span>
+        </div>
+
+    </div>
+    <div class="forecast-header">
+        <h1>📊 AI Financial Forecast</h1>
+        <p>Here is your predicted financial behavior for the future based on your spending patterns.</p>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="cards-row">
+
+    <div class="card income-card">
+        <h3>📉 Predicted Expense</h3>
+        <h1 id="predictedExpense">₹0</h1>
+        <p>Estimated total spending money</p>
+    </div>
+
+    <div class="card expense-card">
+        <h3>💰 Expected Savings</h3>
+        <h1 id="predictedSaving">₹0</h1>
+        <p>Money you can save after expenses</p>
+    </div>
+    </div>
+
+
+</div>
+
+<script src="{{ url_for('static', filename='js/forecast.js') }}"></script>
+
+</body>
+</html>

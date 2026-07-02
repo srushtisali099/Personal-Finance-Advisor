@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Personal Finance Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>Finance AI</h2>
+
+    <a href="/dashboard">🏠 Dashboard</a>
+
+    <a href="/income">💰 Income</a>
+
+    <a href="/expense">💸 Expense</a>
+
+    <a href="/forecast-page">📊 Future Forecast</a>
+
+    <a href="/advisor-page">🤖 AI Advisor</a>
+
+    <button id="logoutBtn">Logout</button>
+
+</div>
+
+
+<div class="main">
+
+    <div class="topbar">
+
+    <h1>Dashboard</h1>
+
+    <div class="user-info">
+        Welcome, <span id="username"></span>
+    </div>
+
+    </div>
+
+
+    <div class="cards">
+
+        <div class="card income">
+
+            <h3>Total Income</h3>
+
+            <h2 id="income">₹0</h2>
+
+        </div>
+
+        <div class="card expense">
+
+            <h3>Total Expense</h3>
+
+            <h2 id="expense">₹0</h2>
+
+        </div>
+
+        <div class="card savings">
+
+            <h3>Savings</h3>
+
+            <h2 id="savings">₹0</h2>
+
+        </div>
+
+    </div>
+
+
+    <div class="charts">
+
+    <div class="chart-card">
+
+        <h2>Expense Distribution</h2>
+
+        <canvas id="expenseChart"></canvas>
+
+    </div>
+
+    <div class="chart-card">
+
+        <h2>Savings Overview</h2>
+
+        <canvas id="savingsChart"></canvas>
+
+    </div>
+
+</div>
+</div>
+
+
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>

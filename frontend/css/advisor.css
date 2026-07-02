@@ -1,0 +1,372 @@
+/* ===========================
+   Global
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    display:flex;
+    background:#f3f4f6;
+}
+
+/* ================= Sidebar ================= */
+
+.sidebar{
+
+    width:240px;
+    height:100vh;
+    background:#1e293b;
+    color:white;
+
+    position:fixed;
+
+    padding:25px 20px;
+
+}
+
+.sidebar h2{
+
+    text-align:center;
+    margin-bottom:40px;
+    font-size:34px;
+
+}
+
+.sidebar a{
+
+    display:block;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px;
+
+    margin-top:8px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+    font-size:17px;
+
+}
+
+.sidebar a:hover,
+.sidebar a.active{
+
+    background:#334155;
+
+    padding-left:22px;
+
+}
+
+.sidebar button{
+
+    width:100%;
+
+    margin-top:50px;
+
+    padding:14px;
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.sidebar button:hover{
+
+    background:#dc2626;
+
+}
+
+/* ================= Main ================= */
+
+.main{
+
+    margin-left:240px;
+
+    width:calc(100% - 240px);
+
+    padding:25px;
+
+}
+
+/* ================= Topbar ================= */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+.topbar h1{
+
+    font-size:42px;
+
+    color:#111827;
+
+}
+
+.user-info{
+
+    background:white;
+
+    padding:14px 25px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+.user-info span{
+
+    color:#2563eb;
+
+}
+
+/* ================= Cards ================= */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+    margin-bottom:25px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.card h3{
+
+    color:white;
+
+    font-size:18px;
+
+    margin-bottom:18px;
+
+}
+
+.card h2{
+
+    color:white;
+
+    font-size:38px;
+
+}
+
+/* ================= Card Colors ================= */
+
+.score-card{
+
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+
+}
+
+.health-card{
+
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+
+}
+
+.budget-card{
+
+    background:linear-gradient(135deg,#f59e0b,#fbbf24);
+
+}
+
+.saving-card{
+
+    background:linear-gradient(135deg,#0f766e,#14b8a6);
+
+}
+
+.emergency-card{
+
+    background:linear-gradient(135deg,#7c3aed,#8b5cf6);
+
+}
+
+.recommendation-card{
+
+    background:linear-gradient(135deg,#0891b2,#06b6d4);
+
+}
+
+.additional-card{
+
+    background:linear-gradient(135deg,#dc2626,#ef4444);
+
+}
+
+.spending-card{
+        background:linear-gradient(135deg,#ef59f7,#f32ec8);
+}
+
+.budgetLeft-card{
+        background:linear-gradient(135deg,#2563eb,#3b82f6);
+}
+
+
+/* ================= Recommendation ================= */
+
+.recommendation-section{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    margin-top:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.recommendation-section h2{
+
+    color:#111827;
+
+    margin-bottom:25px;
+
+    font-size:30px;
+
+}
+
+#recommendationList{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.recommendation{
+
+    background:#f8fafc;
+
+    border-left:8px solid #2563eb;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.recommendation:hover{
+
+    transform:translateX(8px);
+
+    background:#eef6ff;
+
+}
+
+/* ================= Responsive ================= */
+
+@media(max-width:1100px){
+
+.cards{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:800px){
+
+.sidebar{
+
+width:200px;
+
+}
+
+.main{
+
+margin-left:200px;
+
+width:calc(100% - 200px);
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+.topbar{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:20px;
+
+}
+
+.topbar h1{
+
+font-size:34px;
+
+}
+
+}
